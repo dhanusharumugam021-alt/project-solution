@@ -5,10 +5,8 @@ https://dhanusharumugam021-alt.github.io/project-solution/
 
 ## Project URL
 
-https://dhanusharumugam021-alt.github.io/project-solution/
+https://roadmap.sh/projects/portfolio-website
 
 ## Live Website
 
 https://dhanusharumugam021-alt.github.io/project-solution/
-
-https://roadmap.sh/projects/portfolio-website
