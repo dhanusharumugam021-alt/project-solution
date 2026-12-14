@@ -5,7 +5,7 @@ https://dhanusharumugam021-alt.github.io/project-solution/
 
 ## Project URL
 
-PASTE THE COPIED PROJECT URL HERE
+https://dhanusharumugam021-alt.github.io/project-solution/
 
 ## Live Website
 
